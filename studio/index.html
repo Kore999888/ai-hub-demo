@@ -3,37 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=../#/image-studio">
   <title>生图工作室 · AI Hub</title>
-  <link rel="icon" href="../assets/logo.png">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/studio.js" defer></script>
 </head>
 <body>
-  <header class="shell topbar">
-    <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="32" height="32">AI Hub</a>
-    <nav aria-label="主导航"><a href="../">首页</a><a href="./" aria-current="page">生图工作室</a></nav>
-  </header>
-  <main class="shell studio">
-    <div class="studio-intro"><h1>生图工作室</h1><p class="intro">这是模拟流程。提交提示词后，页面会展示预置图片。</p></div>
-    <div class="workspace">
-      <form class="panel composer" id="composer">
-        <label class="field-title" for="prompt">提示词</label>
-        <textarea id="prompt" required maxlength="400" rows="5" placeholder="描述你想看到的画面"></textarea>
-        <div class="choices" aria-label="示例提示词" role="group">
-          <button type="button" class="chip" data-example="sea">海边日落</button>
-          <button type="button" class="chip" data-example="dunes">沙丘晨光</button>
-        </div>
-        <label class="field-title" for="ratio">画幅</label>
-        <select id="ratio"><option value="4:3">横图 4:3</option><option value="1:1">方图 1:1</option><option value="3:4">竖图 3:4</option></select>
-        <button class="button generate" type="submit">模拟生成 <span aria-hidden="true">✦</span></button>
-      </form>
-      <section class="panel output" aria-labelledby="output-title">
-        <div class="output-header"><h2 id="output-title">结果预览</h2><a id="download" class="chip" download hidden>下载图片</a></div>
-        <div class="preview" id="preview"><div id="empty"><span aria-hidden="true">✦</span><p>生成后将在这里显示图片</p></div><canvas id="result" role="img" hidden></canvas></div>
-        <p class="status" id="status" role="status" aria-live="polite"></p>
-      </section>
-    </div>
-  </main>
-  <footer class="shell footer"><span>AI Hub</span><span>静态演示 · 预置图片与模拟交互</span></footer>
+  <main><a href="../#/image-studio">打开 AI Hub 生图工作室</a></main>
 </body>
 </html>
